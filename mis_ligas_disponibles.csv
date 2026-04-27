@@ -1,0 +1,14 @@
+name,code,plan
+Campeonato Brasileiro Série A,BSA,TIER_ONE
+Championship,ELC,TIER_ONE
+Premier League,PL,TIER_ONE
+UEFA Champions League,CL,TIER_ONE
+European Championship,EC,TIER_ONE
+Ligue 1,FL1,TIER_ONE
+Bundesliga,BL1,TIER_ONE
+Serie A,SA,TIER_ONE
+Eredivisie,DED,TIER_ONE
+Primeira Liga,PPL,TIER_ONE
+Copa Libertadores,CLI,TIER_FOUR
+Primera Division,PD,TIER_ONE
+FIFA World Cup,WC,TIER_ONE
